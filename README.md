@@ -13,6 +13,14 @@ docker compose up -d --build        # PC: http://localhost:3001
 
 Build pertama butuh beberapa menit.
 
+## Jalankan lewat curl
+
+```bash
+mkdir -p Gnux-Ubuntu-Shell && curl -fsSL https://github.com/Palvarzi1234/Gnux-Ubuntu-Shell/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C Gnux-Ubuntu-Shell && DURATION=1h bash Gnux-Ubuntu-Shell/startlinux.sh
+```
+
+Setelah build selesai, buka port 3001 (Cloud Shell: Web Preview > Change port).
+
 ## Catatan
 
 - Login dan pengaturan tersimpan di `~/webtop-ubuntu2604-xfce` (atau `./config` untuk Compose). Jangan dibagikan atau di-commit.

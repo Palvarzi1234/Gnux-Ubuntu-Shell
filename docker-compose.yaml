@@ -1,0 +1,19 @@
+services:
+  webtop:
+    build:
+      context: .
+      pull: true
+    image: webtop-ubuntu2604-xfce
+    container_name: webtop-ubuntu2604-xfce
+    hostname: webtop
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Jakarta
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - ./config:/config
+    shm_size: "1gb"
+    stop_grace_period: 30s
+    restart: unless-stopped
